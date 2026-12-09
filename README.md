@@ -147,4 +147,4 @@ VB.NET (.NET Framework 4.8) · Windows Forms · SQL Server · RDLC reports · BC
 
 ## License
 
-[GPL-3.0](LICENSE)
+Copyright (C) 2025 Elias. Released under the [GPL-3.0](LICENSE). See [`NOTICE`](NOTICE).

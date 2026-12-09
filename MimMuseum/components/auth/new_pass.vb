@@ -1,4 +1,7 @@
-﻿Public Class new_pass
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Public Class new_pass
     Private ReadOnly db_obj As New db_controller()
 
     Private Sub set_pass_btn_Click(sender As Object, e As EventArgs) Handles set_pass_btn.Click

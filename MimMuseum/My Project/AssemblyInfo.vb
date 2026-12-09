@@ -1,4 +1,7 @@
-﻿Imports System
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Imports System
 Imports System.Reflection
 Imports System.Runtime.InteropServices
 
@@ -10,9 +13,9 @@ Imports System.Runtime.InteropServices
 
 <Assembly: AssemblyTitle("MimMuseum")>
 <Assembly: AssemblyDescription("")>
-<Assembly: AssemblyCompany("")>
+<Assembly: AssemblyCompany("Elias")>
 <Assembly: AssemblyProduct("MimMuseum")>
-<Assembly: AssemblyCopyright("Copyright ©  2025")>
+<Assembly: AssemblyCopyright("Copyright © 2025 Elias")>
 <Assembly: AssemblyTrademark("")>
 
 <Assembly: ComVisible(False)>

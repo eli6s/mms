@@ -1,4 +1,7 @@
-﻿Public Class login
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Public Class login
     Private ReadOnly db_obj As New db_controller()
 
     ' disable the login button when both the username & password fields are empty, enable it otherwise

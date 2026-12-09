@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' boutique inventory form. supports image upload for each item,
 ''' optional mineral reference, soft delete via is_active toggle.
 ''' low-stock items (≤5 units) highlighted in red.

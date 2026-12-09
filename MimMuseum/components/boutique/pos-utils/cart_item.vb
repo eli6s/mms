@@ -1,4 +1,7 @@
-﻿Public Class cart_item
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Public Class cart_item
     Public Property item_id As Integer
     Public Property item_name As String
     Public Property quantity As Integer

@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' shared employees form. set building_filter before load to choose which
 ''' employees to display. "museum" → manager+assistant, "boutique" → cashier.
 ''' the host user control passes the right string in.

@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' donations form. supports both standard donations and event-tied donations.
 ''' donor_id is nullable — null means anonymous donor.
 ''' </summary>

@@ -1,4 +1,7 @@
-﻿Module ctrl_helpers
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Module ctrl_helpers
 
     ' get a user control by its name, or Nothing if not found
     Public Function get_ctrl(parent As Control, name As String) As UserControl

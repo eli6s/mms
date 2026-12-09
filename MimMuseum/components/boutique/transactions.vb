@@ -1,4 +1,7 @@
-﻿' shows all transactions with a side panel for line items.
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+' shows all transactions with a side panel for line items.
 ' managers can delete transactions, cashiers cannot.
 ' includes a "view receipt" button that opens receipt_viewer.
 

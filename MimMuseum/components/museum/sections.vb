@@ -1,4 +1,7 @@
-﻿Public Class sections
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Public Class sections
 
     Private ReadOnly db_obj As New db_controller()
     Private current_mode As FormMode = FormMode.Add

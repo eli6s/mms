@@ -1,4 +1,7 @@
-﻿' `permission_manager` is essentially the "engine" under the hood. `session_manager.vb` just calls these functions.
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+' `permission_manager` is essentially the "engine" under the hood. `session_manager.vb` just calls these functions.
 ' we do NOT call them directly. `session_manager` is always called instead because it already knows who's logged in.
 
 Friend NotInheritable Class permission_manager

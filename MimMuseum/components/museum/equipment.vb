@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' Shared equipment form. Set building_filter before load.
 ''' "museum" or "boutique" — passed by the host UserControl.
 ''' </summary>

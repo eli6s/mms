@@ -1,4 +1,7 @@
-﻿' boutique maintenance host. wraps the shared museum_maintenance user control
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+' boutique maintenance host. wraps the shared museum_maintenance user control
 ' with building_filter = "boutique".
 Public Class maintenance
 

@@ -1,4 +1,7 @@
-﻿' settings form. shows the logged-in user's profile info.
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+' settings form. shows the logged-in user's profile info.
 ' read-only labels for identity fields (name, gender, dob, hire date,
 ' position, salary, username). only email, phone, and home address
 ' are editable. password is changed via change_pass_btn which opens
@@ -15,6 +18,19 @@ Public Class settings
 
     Private Sub settings_load(sender As Object, e As EventArgs) Handles MyBase.Load
         load_profile()
+
+        ' about line under the account card
+        Dim about_lbl As New Label With {
+            .Text = "MIM Museum Management System v1.0.0 · © 2025 Elias",
+            .ForeColor = Color.FromArgb(12, 37, 84),
+            .BackColor = Color.Transparent,
+            .Font = New Font("Arial", 10.0F),
+            .TextAlign = ContentAlignment.MiddleCenter,
+            .AutoSize = False,
+            .Location = New Point(CuiPanel1.Left, CuiPanel1.Bottom + 12),
+            .Size = New Size(CuiPanel1.Width, 30)
+        }
+        Me.Controls.Add(about_lbl)
     End Sub
 
 

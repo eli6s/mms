@@ -1,4 +1,7 @@
-﻿Imports OxyPlot
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Imports OxyPlot
 
 Module config
     Public ReadOnly btn_active_color As Color = Color.FromArgb(97, 189, 250)

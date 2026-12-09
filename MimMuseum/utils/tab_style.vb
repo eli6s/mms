@@ -1,4 +1,7 @@
-﻿Module tab_style
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Module tab_style
     Private ReadOnly clr_active_bg As Color = Color.FromArgb(12, 37, 84)    ' navy
     Private ReadOnly clr_strip_bg As Color = Color.FromArgb(166, 209, 255) ' matches tab page bg
     Private ReadOnly clr_active_text As Color = Color.White

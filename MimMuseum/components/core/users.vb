@@ -1,4 +1,7 @@
-﻿
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+
 ' TODO: really make sense of this form
 
 Public Class users

@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' events form. manages events with staff assignment (employees) and
 ''' attendee registration (guests) via CheckedListBox controls for the
 ''' many-to-many relationships.

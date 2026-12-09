@@ -1,4 +1,7 @@
-﻿Public Class countries
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Public Class countries
     Private ReadOnly db_obj As New db_controller()
     Private Const select_sql As String = "SELECT country_name FROM countries"
 

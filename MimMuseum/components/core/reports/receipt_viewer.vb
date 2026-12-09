@@ -1,4 +1,7 @@
-﻿Imports Microsoft.Reporting.WinForms
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Imports Microsoft.Reporting.WinForms
 
 ''' <summary>
 ''' receipt viewer. takes the transaction uuid in the constructor,

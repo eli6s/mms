@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' reports hub. shows three buttons that open the report viewers in modal dialogs.
 ''' acts as the landing page for the Reports module.
 ''' </summary>

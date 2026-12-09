@@ -1,4 +1,7 @@
-﻿Friend NotInheritable Class session_manager
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Friend NotInheritable Class session_manager
 
     Public Shared Property employee_id As Integer = 0
     Public Shared Property user_name As String = String.Empty

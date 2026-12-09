@@ -1,4 +1,7 @@
-﻿''' <summary>
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+''' <summary>
 ''' shared maintenance form. set building_filter before load.
 ''' "museum" or "boutique" — passed by the host user control.
 ''' also handles the equipment_maintenance join table so the user can

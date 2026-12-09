@@ -1,3 +1,6 @@
+-- SPDX-FileCopyrightText: 2025 Elias
+-- SPDX-License-Identifier: GPL-3.0-or-later
+
 IF OBJECT_ID('dbo.classifications', 'U') IS NULL
 BEGIN
     CREATE TABLE classifications (

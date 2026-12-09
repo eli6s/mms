@@ -1,4 +1,7 @@
-﻿Imports System.Data.SqlClient
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Imports System.Data.SqlClient
 
 Public Class pos
     Private Const VAT_RATE As Decimal = 0.11D

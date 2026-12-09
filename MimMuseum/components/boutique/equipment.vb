@@ -1,4 +1,7 @@
-﻿' boutique equipment host. wraps the shared museum_equipment user control
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+' boutique equipment host. wraps the shared museum_equipment user control
 ' with building_filter = "boutique" so the grid + inserts use that building tag.
 Public Class boutique_equipment
 

@@ -1,4 +1,7 @@
-﻿Imports System.Data.SqlClient
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Imports System.Data.SqlClient
 
 ' no need for a function to close connections since
 ' the context manager automatically handles it for us

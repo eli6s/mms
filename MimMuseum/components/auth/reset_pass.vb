@@ -1,4 +1,7 @@
-﻿Imports System.Random
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+Imports System.Random
 Imports System.Security
 
 Public Class reset_pass

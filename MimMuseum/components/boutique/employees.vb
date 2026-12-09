@@ -1,4 +1,7 @@
-﻿' boutique employees host. wraps the shared museum_employees user control
+﻿' SPDX-FileCopyrightText: 2025 Elias
+' SPDX-License-Identifier: GPL-3.0-or-later
+
+' boutique employees host. wraps the shared museum_employees user control
 ' with building_filter = "boutique" so it only shows cashiers.
 Public Class boutique_employees
 
